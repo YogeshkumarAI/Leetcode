@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/YogeshkumarAI/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/YogeshkumarAI/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2785-sort-vowels-in-a-string](https://github.com/YogeshkumarAI/Leetcode/tree/master/2785-sort-vowels-in-a-string) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/YogeshkumarAI/Leetcode/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/YogeshkumarAI/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/YogeshkumarAI/Leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/YogeshkumarAI/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -431,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/YogeshkumarAI/Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/YogeshkumarAI/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/YogeshkumarAI/Leetcode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/YogeshkumarAI/Leetcode/tree/master/2825-make-string-a-subsequence-using-cyclic-increments) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/YogeshkumarAI/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YogeshkumarAI/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/YogeshkumarAI/Leetcode/tree/master/4014-minimum-total-price-after-applying-discounts) |
